@@ -1,6 +1,6 @@
-# AI Safely
+# Windrose AI
 
-**AI Safely** is a public education site and resource hub focused on safe, thoughtful use of generative AI tools in schools, nonprofits, and caregiving environments.
+**Windrose AI** is a public education site and resource hub focused on safe, thoughtful use of generative AI tools in schools, nonprofits, and caregiving environments.
 
 Built with:
 
